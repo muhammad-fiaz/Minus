@@ -16,7 +16,6 @@ __pycache__/
 *.so
 
 # Virtual environments
-.env
 .venv/
 env/
 venv/
@@ -45,7 +44,6 @@ dmypy.json
 .idea/
 
 # VS Code
-.vscode/
 
 # Streamlit
 .streamlit/config.toml
@@ -57,7 +55,6 @@ dmypy.json
 
 # Environments
 .envrc
-.env.*
 
 # pyenv
 .python-version
@@ -110,3 +107,5 @@ Thumbs.db
 *.tmp
 *.temp
 
+config.bat
+node_modules
